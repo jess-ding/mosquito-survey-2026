@@ -1,0 +1,23 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.positai
+
+.Renviron
+.env
+.httr-oauth
+
+# Quarto generated files
+/.quarto/
+/_site/
+/_freeze/
+**/*_cache/
+
+# Confidential research files
+/data_raw/
+/data_private/
+/credentials/
+
+
+**/*.quarto_ipynb

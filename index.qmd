@@ -1,0 +1,100 @@
+
+---
+pagetitle: "Home"
+---
+
+:::: {.hero}
+
+::: {.hero-content}
+
+::: {.eyebrow}
+A research project at NC State University
+:::
+
+# Understanding mosquitoes in our neighborhoods
+
+We are studying Wake County residents' experiences with mosquitoes and how households deal with them around their homes.
+
+Our goal is to better understand these experiences and inform mosquito control strategies that meet the needs of local communities.
+
+[Learn about our study](research.qmd){.button-primary}
+
+:::
+
+::: {.hero-image}
+![](images/ncsu_aerial2.jpg)
+:::
+
+::::
+
+## Our study so far
+
+Thank you to the Wake County residents who have taken the time to share their experiences with us!
+
+:::: {.stat-grid}
+
+::: {.stat-card}
+[—]{.stat-number}
+
+[Households participated]{.stat-label}
+:::
+
+::: {.stat-card}
+[—]{.stat-number}
+
+[Neighborhood areas represented]{.stat-label}
+:::
+
+::::
+
+[View study progress →](progress.qmd)
+
+::: {.highlight-section}
+
+## Were you invited to participate?
+
+Every household's experience matters. Whether mosquitoes bother you or not, and whether or not you take steps to control them, we want to hear from you.
+
+If your household received an invitation to participate, please follow the instructions provided in your invitation letter.
+
+[Learn more about participating](faq.qmd){.button-primary}
+
+:::
+
+## About our research
+
+:::: {.research-grid}
+
+::: {.research-card}
+
+![](images/ncsu_emxr.jpg)
+
+### Mosquito field research
+
+Studying mosquito populations and their distribution across Wake County.
+
+[Learn more →](research.qmd)
+
+:::
+
+::: {.research-card}
+
+![](images/aedes-albo-bloodfed.jpg)
+
+### Household survey
+
+Learning about residents' experiences with mosquitoes and the ways households deal with them.
+
+[Learn more →](research.qmd)
+
+:::
+
+::::
+
+## What happens next?
+
+After the study is complete, we plan to share what we learn with Wake County residents, local mosquito control professionals, and county officials.
+
+## Have questions?
+
+[Contact our research team](contact.qmd) or visit our [frequently asked questions](faq.qmd).

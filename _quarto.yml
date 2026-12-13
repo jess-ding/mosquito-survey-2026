@@ -1,0 +1,47 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Wake County Mosquito Survey"
+  search: false
+
+  navbar:
+    background: "#990000"
+    foreground: "#f2f2f2"
+    pinned: true
+
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: About
+      - href: progress.qmd
+        text: Progress
+      - href: faq.qmd
+        text: FAQs
+      - href: contact.qmd
+        text: Contact
+
+  page-footer:
+    background: "#990000"
+    foreground: "#f2f2f2"
+    left: |
+      North Carolina State University  
+      Department of Entomology and Plant Pathology
+    right: |
+      [Contact the research team](contact.qmd)
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    smooth-scroll: true
+    page-layout: full
+    mainfont: "Roboto"
+
+execute:
+  echo: false
+  warning: false
+  message: false
